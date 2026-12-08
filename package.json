@@ -29,7 +29,7 @@
     "@actions/github": "^9.1.1",
     "@iarna/toml": "^2.2.5",
     "eslint": "^10.15.0",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "spdx-correct": "^4.0.0",
     "spdx-expression-parse": "^5.0.0",
     "yaml": "^2.9.1"

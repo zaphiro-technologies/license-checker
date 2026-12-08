@@ -1,9 +1,15 @@
 # license-checker Release Notes
 
-## 1.0.3-dev - 2026-11-26
+## 1.0.3-dev - 2026-12-08
 
 ### Dependencies
 
+- build(deps): bump fast-xml-parser from 5.12.0 to 5.12.1 (PR #16 by
+  @dependabot[bot])
+- build(deps): bump cross-spawn from 7.0.6 to 7.1.2 (PR #15 by @dependabot[bot])
+- build(deps-dev): bump the all-dependencies group with 5 updates (PR #14 by
+  @dependabot[bot])
+- build(deps): bump undici from 8.10.0 to 8.13.1 (PR #13 by @dependabot[bot])
 - build(deps): bump the all-dependencies group with 6 updates (PR #12 by
   @dependabot[bot])
 - build(deps): bump the all-dependencies group with 4 updates (PR #11 by

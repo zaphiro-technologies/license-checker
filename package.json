@@ -29,7 +29,7 @@
     "@actions/github": "^9.1.1",
     "@iarna/toml": "^2.2.5",
     "eslint": "^10.17.0",
-    "minimatch": "^11.0.18",
+    "minimatch": "^11.0.23",
     "spdx-correct": "^4.0.0",
     "spdx-expression-parse": "^5.0.0",
     "yaml": "^2.9.1"
@@ -43,7 +43,7 @@
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "^5.7.2",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vite": "^8",
     "vitest": "^5.1.2"
   }
